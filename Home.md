@@ -1,3 +1,4 @@
+começa
 /*
 void recursiveToLower(char str[])
 {
@@ -7,7 +8,7 @@ void recursiveToLower(char str[])
   }
 }
 
-
+termina
 
 
 
